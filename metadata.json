@@ -1,0 +1,6 @@
+{
+  "name": "Aldib's Birthday Celebration & Memories",
+  "description": "An elegant and festive birthday celebration web app for Aldib with a photo memory gallery, customizable birthday wishes, countdown, interactive party effects, and instant sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
